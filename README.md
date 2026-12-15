@@ -1,15 +1,11 @@
-# Linear Algebra & Geometry
+# Linear Algebra
 
-**HSE University coursework · Mathematical foundations for data science**
+Computational labs from HSE University's Linear Algebra and Geometry course.
 
-Computational exercises connecting linear algebra to regression and data representations: matrix operations, singular-value decomposition, low-rank approximation and random projections.
+- [Matrix computations](matrix-computations.ipynb): determinants, numerical precision and matrix operations.
+- [Linear regression](linear-regression.ipynb): least squares, fitting and train/test evaluation.
+- [Singular value decomposition](singular-value-decomposition.ipynb): low-rank approximation and matrix representations.
 
-The notebooks combine instructional material with student exercises. They document mathematical practice rather than a standalone research contribution.
+**Python · NumPy · SciPy · Matplotlib**
 
-## Organized collection
-
-The [linear-algebra section of my coursework portfolio](https://github.com/tsisarukm/hse-coursework/tree/main/courses/linear-algebra) includes a recovered laboratory assignment on numerical precision and matrix computations, alongside the regression/decomposition exercises.
-
-**Tools:** Python · NumPy · SciPy · Matplotlib · Jupyter.
-
-Read notebook imports and data requirements before execution. Course-provided prompts and source credits are retained.
+Open the notebooks in Jupyter. Regression exercises require the course `train.txt` and `test.txt` files. Original assignment prompts and starter-code credits are retained. Notebook outputs are cleared; experiments have not been rerun during organization.
